@@ -1,0 +1,83 @@
+{
+  "entries": [
+    {
+      "date": "Monday 15 June 2026",
+      "title": "Multi-country filter",
+      "items": [
+        "Replaced single-country dropdown with multi-select country chips (DE, ES, IT, …).",
+        "Select multiple markets to compare side-by-side; use Select all / Clear to reset.",
+        "Show gaps only works across the selected countries (row shown if any selected market has a gap)."
+      ]
+    },
+    {
+      "date": "Monday 15 June 2026",
+      "title": "Deep pass: Apple Intelligence & regulated features",
+      "items": [
+        "Verified all 33 iOS Apple Intelligence rows against apple.com language lists — no changes required.",
+        "Verified macOS Apple Intelligence rows (Notifications Summaries, Live Translation) — correct.",
+        "Verified AirPods Hearing Health against Apple regulatory country lists — correct.",
+        "Corrected Norway DMA scope: Siri AI & iPhone Mirroring now available; EU-only marketplace features now unavailable.",
+        "Expanded Exceptions with EU vs EEA DMA scope and Apple Intelligence language guidance."
+      ]
+    },
+    {
+      "date": "Monday 15 June 2026",
+      "title": "Re-verified matrix against Apple feature availability pages",
+      "items": [
+        "Cross-checked iOS/iPadOS 26, watchOS 26, macOS Tahoe, and AirPods Hearing Health against apple.com feature-availability pages.",
+        "Fixed iOS Communication Safety and Safety Warnings (now available in DE, ES, IT, FR, UK, NL, SE, BE).",
+        "Corrected Maps rows: Flyover, Augmented Reality Walking Directions, Indoor Maps (Airports & Malls), and Transit Directions (Portugal).",
+        "Fixed watchOS Siri / Siri Speaks availability; cleaned up International Emergency Calling feature name."
+      ]
+    },
+    {
+      "date": "Monday 15 June 2026",
+      "title": "Added Apple Gift Card (Store)",
+      "items": [
+        "Added Apple Gift Card row under Store — available in all 15 managed markets.",
+        "Added region-lock clarification: cards redeem only on an Apple Account in the purchase country."
+      ]
+    },
+    {
+      "date": "Monday 15 June 2026",
+      "title": "Added offline build script (build_html.py)",
+      "items": [
+        "Added build_html.py to regenerate HTML from CSV + changelog without network or AI.",
+        "Edit CONFIG in build_html.py for last-updated banner and subtitle platforms.",
+        "Edit EXCEPTIONS list in build_html.py to update clarifications footer."
+      ]
+    },
+    {
+      "date": "Monday 15 June 2026",
+      "title": "visionOS section removed; UK & IE English-native display",
+      "items": [
+        "Removed visionOS platform section (8 rows); Vision Pro remains under Hardware and Exceptions.",
+        "United Kingdom and Ireland now show ✅ instead of 🔶 for English-supported features.",
+        "Matrix is now 277 availability features."
+      ]
+    },
+    {
+      "date": "Monday 15 June 2026",
+      "title": "Advisory section removed — context moved to Exceptions & AppleCare callout",
+      "items": [
+        "Removed Advisory platform rows (4 ℹ️ rows) from the matrix.",
+        "Moved consumer-law and AppleCare guidance into Exceptions & clarifications.",
+        "Added inline AppleCare & consumer law callout under the AppleCare section.",
+        "Removed ℹ️ from the legend; matrix is now 285 availability features."
+      ]
+    },
+    {
+      "date": "Monday 15 June 2026",
+      "title": "watchOS 26 / iOS/iPadOS 26 / macOS Tahoe / AirPods hearing health",
+      "items": [
+        "Initial verified availability matrix for 15 European markets (289 features).",
+        "Platforms: iOS/iPadOS, macOS, watchOS, AirPods, visionOS, AppleCare, Hardware, Store, Regulatory, Advisory.",
+        "Added English-required flag for language-dependent features.",
+        "Vision Pro purchase availability set to Germany, France, and United Kingdom only.",
+        "Apple Store retail locations added for Belgium (Brussels) and Austria (Vienna).",
+        "watchOS section re-verified against Apple watchOS 26 feature availability.",
+        "AirPods Hearing Health (regulated) and AirPods Software sections added."
+      ]
+    }
+  ]
+}
